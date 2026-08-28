@@ -1,8 +1,12 @@
 # grug-grug
 
 [![AI-DECLARATION: copilot](https://img.shields.io/badge/䷼%20AI--DECLARATION-copilot-fee2e2?labelColor=fee2e2)](https://ai-declaration.md)
+[![Dimwit Pledge](https://dimwit.me/pledge.svg)](https://dimwit.me/pledge)
 
 Grug small brained skill. Grug look at code, diffs, PRs, snippets. Grug sniff out complexity demon before demon get comfortable and invite friends.
+
+> [!NOTE]
+> This project is backed by the [Dimwit Pledge](https://dimwit.me/pledge).
 
 ## What Grug Do
 
