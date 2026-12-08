@@ -1,0 +1,11 @@
+{
+  "name": "grug-grug",
+  "version": "0.2.0",
+  "description": "Grug brained code review. Hunts the complexity demon alone (ic) or sits down with the Ponytail reviewer and brings back one short list (lead).",
+  "author": {
+    "name": "DimwitLabs",
+    "url": "https://github.com/DimwitLabs"
+  },
+  "homepage": "https://github.com/DimwitLabs/grug-grug",
+  "license": "MIT"
+}

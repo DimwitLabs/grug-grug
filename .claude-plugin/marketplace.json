@@ -1,0 +1,15 @@
+{
+  "name": "grug-grug",
+  "owner": {
+    "name": "DimwitLabs",
+    "url": "https://github.com/DimwitLabs"
+  },
+  "plugins": [
+    {
+      "name": "grug-grug",
+      "description": "Grug brained code review. Hunts the complexity demon alone (ic) or sits down with the Ponytail reviewer and brings back one short list (lead).",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
