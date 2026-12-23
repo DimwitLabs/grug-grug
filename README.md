@@ -44,7 +44,7 @@ git clone https://github.com/DimwitLabs/grug-grug ~/.claude/skills/grug-grug
 As a plugin, modes become own commands, `/grug-grug:ic` and `/grug-grug:lead`:
 
 ```
-/plugin marketplace add DimwitLabs/dimwittery
+/plugin marketplace add DimwitLabs/Dimwittery
 /plugin install grug-grug@dimwittery
 ```
 
