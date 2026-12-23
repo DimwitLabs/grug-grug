@@ -44,9 +44,11 @@ git clone https://github.com/DimwitLabs/grug-grug ~/.claude/skills/grug-grug
 As a plugin, modes become own commands, `/grug-grug:ic` and `/grug-grug:lead`:
 
 ```
-/plugin marketplace add DimwitLabs/Dimwittery
-/plugin install grug-grug@dimwittery
+/plugin marketplace add DimwitLabs/grug-grug
+/plugin install grug-grug@grug-grug
 ```
+
+It also comes with [Dimwittery](https://github.com/DimwitLabs/Dimwittery), alongside the other Dimwit skills.
 
 ## Grug Friends
 
