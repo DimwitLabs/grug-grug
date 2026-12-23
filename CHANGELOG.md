@@ -2,6 +2,10 @@
 
 What grug change, newest on top.
 
+## 0.2.1 - 2026-12-17
+
+Grug have face now. Is club. Grug also live in [Dimwittery](https://github.com/DimwitLabs/dimwittery) with friends.
+
 ## 0.2.0 - 2026-12-09
 
 Now there two grug.
