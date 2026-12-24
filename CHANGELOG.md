@@ -2,6 +2,10 @@
 
 What grug change, newest on top.
 
+## 0.2.2 - 2026-12-24
+
+Grug stop peeking in settings folder to find headroom. Grug just look if headroom skill is there.
+
 ## 0.2.1 - 2026-12-17
 
 Grug have face now. Is club. Grug also live in [Dimwittery](https://github.com/DimwitLabs/Dimwittery) with friends.
